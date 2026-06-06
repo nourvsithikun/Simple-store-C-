@@ -3,6 +3,7 @@
 using namespace std;
 
 int main() {
+
     int id, qty;
     string name;
     double price, subtotal, discount, total, totalRiel;
